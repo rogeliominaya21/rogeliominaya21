@@ -1,23 +1,22 @@
 <div align="center">
-  <h1>¡Hola! Soy Rogelio Minaya 👋</h1>
+  <h1>Rogelio Minaya</h1>
   <h3>Estudiante de Ingeniería Informática | Desarrollador Backend & Frontend</h3>
 </div>
 
 ---
 
-### 👨‍💻 Sobre mí
+### Sobre mí
 
-Estudiante de Ingeniería Informática en la Universidad Ricardo Palma, desarrollador de webs y sistemas con experiencia en diseño y lógica de backend. Me gusta aprender nuevos temas de forma constante, investigar nuevas tecnologías y frameworks, y trabajar en equipo bajo presión.
+Estudiante de Ingeniería Informática en la Universidad Ricardo Palma, desarrollador de webs y sistemas con experiencia en diseño y lógica de backend. Me gusta aprender nuevos temas de forma constante, investigar, aprender nuevas tecnologías y frameworks, y trabajar en equipo bajo presión.
 
-- 🎓 **Formación:** Ingeniería Informática — Universidad Ricardo Palma
-- 💻 **Enfoque:** Desarrollo Web & Sistemas (Backend y Frontend)
-- 🚀 **Objetivo:** Seguir creciendo en arquitectura de software, buenas prácticas y nuevas tecnologías
+- **Formación:** Ingeniería Informática — Universidad Ricardo Palma
+- **Enfoque:** Desarrollo Web & Sistemas (Backend y Frontend)
+- **Objetivo:** Seguir creciendo en arquitectura de software, buenas prácticas y nuevas tecnologías
 
 ---
 
-### 🛠️ Tech Stack
+### Lenguajes y Frameworks
 
-#### Lenguajes, Frameworks y Web
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -28,23 +27,17 @@ Estudiante de Ingeniería Informática en la Universidad Ricardo Palma, desarrol
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
-#### Base de Datos
+### Base de Datos
+
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
 </p>
 
-#### IDEs y Herramientas
+### IDEs y Herramientas
+
 <p>
   <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white" alt="Visual Studio" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
-
----
-
-### 📊 Estadísticas de GitHub
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rogeliominaya21&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rogeliominaya21&layout=compact&langs_count=7&theme=tokyonight" alt="Top Languages" />
-</div>
